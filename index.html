@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170713">
+<title>رسالة حب ❤️</title>
+<style>
+:root{--bg:#090509;--panel:#260d20;--panel2:#3b102d;--pink:#f4a8cc;--hot:#b51e68;--text:#fff4fa}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#35102c 0,#130811 48%,#050405 100%);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+main{width:min(100%,760px);margin:auto;padding:22px 16px 60px}
+.panel{background:linear-gradient(145deg,#321027,#210a1b);border:1px solid #612447;border-radius:30px;padding:28px 20px;margin:18px 0;box-shadow:0 15px 45px #0008}
+#lockScreen{min-height:85vh;display:grid;place-items:center}
+.lockbox{width:100%;text-align:center;padding:35px 20px}
+.lock{font-size:64px;margin-bottom:16px}
+h1{font-size:clamp(28px,7vw,46px);margin:12px 0 24px;color:#ffd0e5}
+input{width:min(100%,520px);border:0;border-radius:60px;padding:22px 18px;background:#563047;color:white;text-align:center;font-size:24px;letter-spacing:8px;outline:2px solid transparent}
+input:focus{outline-color:#d94f91}
+button{border:0;border-radius:30px;padding:12px 28px;background:#4b3042;color:#fff;font-size:19px;font-weight:bold;cursor:pointer;margin-top:22px}
+button:active{transform:scale(.97)}
+#error{color:#ff9dbd;min-height:24px;margin-top:12px}
+#site{display:none}
+.hero{text-align:center;padding:34px 14px}
+.couple{font-size:clamp(30px,8vw,52px);font-weight:bold;color:#ffb5d5;white-space:nowrap;direction:rtl;text-shadow:0 0 18px #e63c8b66}
+.date{font-size:clamp(20px,5vw,27px);color:#ffd7e8;margin-top:28px}
+.hearts{font-size:30px;letter-spacing:8px;margin-top:22px;animation:pulse 1.8s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.choices{display:grid;gap:14px;text-align:center}
+.choice{background:linear-gradient(110deg,#5b153f,#8d2058);padding:19px;border-radius:24px;font-size:clamp(20px,5vw,27px);font-weight:bold;color:#fff0f7;box-shadow:0 8px 25px #0005}
+.cards-title{text-align:center;font-size:28px;color:#ffd0e5;margin:12px 0 22px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{height:220px;perspective:1000px;cursor:pointer}
+.card-inner{height:100%;position:relative;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.card.flipped .card-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:25px;padding:18px;background:linear-gradient(145deg,#8b2059,#541438);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid #d65b9a55;box-shadow:0 10px 24px #0005}
+.front strong{font-size:24px;margin-bottom:15px}
+.front span{font-size:36px}
+.front small{font-size:15px;color:#ffd6e8;margin-top:15px}
+.back{transform:rotateY(180deg);background:linear-gradient(145deg,#521338,#9c2866);font-size:20px;line-height:1.8;color:white}
+.hint{text-align:center;color:#eeb5d0;margin:18px 0 0;font-size:14px}
+.float{position:fixed;bottom:-40px;pointer-events:none;opacity:.22;animation:rise 9s linear infinite;font-size:24px;z-index:0}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+footer{text-align:center;color:#bd8aa6;font-size:13px;margin-top:28px}
+@media(max-width:420px){.cards{gap:11px}.card{height:205px}.front strong{font-size:20px}.back{font-size:17px}.panel{padding:22px 15px}}
+</style>
+</head>
+<body>
+<main>
+<section id="lockScreen">
+  <div class="panel lockbox">
+    <div class="lock">🔒</div>
+    <h1>كلمة السر</h1>
+    <form id="unlockForm">
+      <input id="password" type="password" placeholder="••••" autocomplete="off" aria-label="كلمة السر">
+      <br><button type="submit">love</button>
+      <div id="error" role="status"></div>
+    </form>
+  </div>
+</section>
+
+<section id="site">
+  <div class="panel hero">
+    <div class="couple">شموسه ❤️ صاصا</div>
+    <div class="date">أول يوم كلمتك فيه هو 3/12/2026</div>
+    <div class="hearts">💗 💞 💖 💞 💗</div>
+  </div>
+
+  <div class="panel">
+    <div class="choices">
+      <div class="choice">بتحبي زي ما بحبك؟ 💗</div>
+      <div class="choice">أنا بموت فيكي 💞</div>
+      <div class="choice">والله بعشقكك 💕</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="cards-title">افتحي بطاقاتك ❤️</div>
+    <div class="cards">
+      <div class="card" role="button" tabindex="0" aria-label="افتحي البطاقة الأولى"><div class="card-inner"><div class="face front"><strong>البطاقة الأولى</strong><span>💌</span><small>اضغطي لتظهر الرسالة</small></div><div class="face back">وجودك في حياتي بيخلّي كل يوم أحلى ❤️</div></div></div>
+      <div class="card" role="button" tabindex="0" aria-label="افتحي البطاقة الثانية"><div class="card-inner"><div class="face front"><strong>البطاقة الثانية</strong><span>💗</span><small>اضغطي لتظهر الرسالة</small></div><div class="face back">إنتِ من أجمل الحاجات اللي حصلتلي 💞</div></div></div>
+      <div class="card" role="button" tabindex="0" aria-label="افتحي البطاقة الثالثة"><div class="card-inner"><div class="face front"><strong>البطاقة الثالثة</strong><span>🌹</span><small>اضغطي لتظهر الرسالة</small></div><div class="face back">كل ذكرى معاكي ليها مكانة خاصة في قلبي 🌹</div></div></div>
+      <div class="card" role="button" tabindex="0" aria-label="افتحي البطاقة الرابعة"><div class="card-inner"><div class="face front"><strong>البطاقة الرابعة</strong><span>💝</span><small>اضغطي لتظهر الرسالة</small></div><div class="face back">أتمنى دايمًا أشوفك مبسوطة ومحققة كل اللي بتحلمِي بيه 💖</div></div></div>
+    </div>
+    <p class="hint">اضغطي على أي بطاقة علشان تلف وتظهر الرسالة</p>
+  </div>
+  <footer>مصممة بكل حب ❤️</footer>
+</section>
+</main>
+<script>
+const form=document.getElementById('unlockForm');
+const password=document.getElementById('password');
+const error=document.getElementById('error');
+let audioContext=null, melodyTimer=null, noteIndex=0;
+function startOriginalMelody(){
+  try{
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC)return;
+    audioContext=new AC();
+    const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46];
+    const play=()=>{
+      if(!audioContext)return;
+      const osc=audioContext.createOscillator(), gain=audioContext.createGain();
+      osc.type='sine';osc.frequency.value=notes[noteIndex%notes.length];
+      gain.gain.setValueAtTime(0.0001,audioContext.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.055,audioContext.currentTime+.04);
+      gain.gain.exponentialRampToValueAtTime(0.0001,audioContext.currentTime+.65);
+      osc.connect(gain);gain.connect(audioContext.destination);
+      osc.start();osc.stop(audioContext.currentTime+.68);
+      noteIndex++;
+    };
+    play();melodyTimer=setInterval(play,720);
+  }catch(e){}
+}
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  if(password.value.trim().toLowerCase()!=='love'){error.textContent='كلمة السر مش صحيحة، حاولي تاني ❤️';password.value='';return;}
+  document.getElementById('lockScreen').style.display='none';
+  document.getElementById('site').style.display='block';
+  window.scrollTo(0,0);
+  startOriginalMelody();
+  for(let i=0;i<12;i++){
+    const h=document.createElement('div');h.className='float';h.textContent=['💗','💕','💖','❤️'][i%4];
+    h.style.left=(Math.random()*95)+'%';h.style.animationDelay=(Math.random()*7)+'s';h.style.animationDuration=(7+Math.random()*5)+'s';document.body.appendChild(h);
+  }
+});
+document.querySelectorAll('.card').forEach(card=>{
+  const flip=()=>card.classList.toggle('flipped');
+  card.addEventListener('click',flip);
+  card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip();}});
+});
+</script>
+</body>
+</html>
